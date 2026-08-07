@@ -1,4 +1,3 @@
-from django.http import Http404
 from django.shortcuts import render
 
 from .data import LIBROS
@@ -16,7 +15,7 @@ def listado(request):
 def detalle(request, libro_id):
     libro = next((l for l in LIBROS if l["id"] == libro_id), None)
     if libro is None:
-        raise Http404("Libro no encontrado")
+        return render(request, "libros/no_encontrado.html", status=404)
     return render(request, "libros/detalle.html", {"libro": _con_imagen(libro)})
 
 

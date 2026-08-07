@@ -201,6 +201,17 @@ footer {
     color: var(--ink-soft);
 }
 
+.no-encontrado {
+    max-width: 400px;
+    margin: 3rem auto 0;
+    text-align: center;
+}
+
+.no-encontrado p {
+    color: var(--ink-soft);
+    margin: 0.5rem 0 1.5rem;
+}
+
 /* Autor */
 
 .autor {
