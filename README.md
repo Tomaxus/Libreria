@@ -25,10 +25,11 @@ Universidad Pontificia Bolivariana
 biblioteca_coelho/      proyecto Django (settings, urls)
 libros/                 app con la lógica del catálogo
   data.py                lista de libros (datos en memoria, sin base de datos)
-  views.py                listado, detalle y autor
+  views.py                listado, detalle, autor y no_encontrado
   urls.py                  rutas de la app
-  templates/libros/         base.html, listado.html, detalle.html, autor.html
+  templates/libros/         base.html, listado.html, detalle.html, autor.html, no_encontrado.html
   static/libros/               css e imágenes
+Evidencias/              capturas de pantalla del sitio funcionando
 ```
 
 ## Cómo correrlo
@@ -40,7 +41,8 @@ python manage.py runserver
 
 Luego visita:
 
-- `http://127.0.0.1:8000/libros/` — catálogo
+- `http://127.0.0.1:8000/` — redirige al catálogo
+- `http://127.0.0.1:8000/libros/catalogo/` — catálogo
 - `http://127.0.0.1:8000/libros/1/` — detalle de un libro
 - `http://127.0.0.1:8000/libros/autor/` — sobre Paulo Coelho
 
@@ -49,7 +51,7 @@ No requiere `migrate`: los datos viven en `libros/data.py` como una lista de Pyt
 ## Funcionalidad
 
 - **Listado**: recorre todos los libros con un bucle y enlaza cada uno a su página de detalle.
-- **Detalle con ruta dinámica**: cada libro tiene su propia URL (`/libros/<id>/`); si el id no existe, se devuelve un 404.
+- **Detalle con ruta dinámica**: cada libro tiene su propia URL (`/libros/<id>/`); si el id no existe, se muestra una página de "Libro no encontrado" con status 404.
 - **Condicional en la plantilla**: según el número de páginas, muestra "Lectura rápida" o "Lectura extensa".
 - **Layout compartido**: encabezado y pie de página definidos una sola vez en `base.html` y heredados por el resto de plantillas.
 - **HTML5 semántico y Flexbox**: uso de `header`, `nav`, `main`, `section`, `article` y `footer`, con Flexbox en el catálogo y la sección del autor.

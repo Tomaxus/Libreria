@@ -1,7 +1,7 @@
 LIBROS = [
     {
         "id": 1,
-        "titulo": "El peregrino (Diario de un mago)",
+        "titulo": "El peregrino de Compostela",
         "año": 1987,
         "paginas": 224,
         "editorial": {"nombre": "Editorial Planeta", "pais": "Brasil"},
@@ -22,7 +22,7 @@ LIBROS = [
     },
     {
         "id": 4,
-        "titulo": "Las valkirias",
+        "titulo": "Valkirias",
         "año": 1992,
         "paginas": 208,
         "editorial": {"nombre": "Editorial Booket", "pais": "Brasil"},
@@ -134,7 +134,7 @@ LIBROS = [
     },
     {
         "id": 20,
-        "titulo": "El camino del arco",
+        "titulo": "El camino del arquero",
         "año": 2020,
         "paginas": 160,
         "editorial": {"nombre": "Editorial Planeta", "pais": "Brasil"},
