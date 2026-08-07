@@ -1,0 +1,243 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #faf7f2;
+    --ink: #3a352e;
+    --ink-soft: #7a7368;
+    --accent: #b5603f;
+    --accent-soft: #efe1d6;
+    --line: #e6ddd0;
+
+    --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+    --sans: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--sans);
+    background-color: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+h1, h2 {
+    font-family: var(--serif);
+    font-weight: normal;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 3rem;
+    border-bottom: 1px solid var(--line);
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+header h1 {
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+header h1 a {
+    color: var(--ink);
+}
+
+nav a {
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+}
+
+main {
+    padding: 1rem 3rem 4rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+footer {
+    padding: 2rem;
+    text-align: center;
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+}
+
+/* Listado */
+
+.catalogo-header {
+    padding: 2.5rem 0 1rem;
+    text-align: center;
+}
+
+.catalogo-header h2 {
+    font-size: 1.8rem;
+    margin: 0 0 0.4rem;
+}
+
+.catalogo-header p {
+    color: var(--ink-soft);
+    margin: 0;
+}
+
+.catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem 2rem;
+    padding-top: 1rem;
+}
+
+.libro-card {
+    flex: 1 1 250px;
+    border-top: 1px solid var(--line);
+    padding-top: 1.25rem;
+}
+
+.libro-card-link {
+    color: inherit;
+    display: block;
+}
+
+.libro-card-link:hover {
+    text-decoration: none;
+}
+
+.libro-card-link:hover h2 {
+    color: var(--accent);
+}
+
+.libro-card-link:hover .libro-portada {
+    background-color: var(--accent);
+}
+
+.libro-portada {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: var(--accent-soft);
+    margin-bottom: 0.9rem;
+}
+
+.libro-card h2 {
+    font-size: 1.15rem;
+    margin: 0 0 0.4rem;
+    color: var(--ink);
+}
+
+.libro-meta {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+}
+
+/* Detalle */
+
+.detalle-libro {
+    max-width: 480px;
+    margin: 2rem auto 0;
+    text-align: center;
+}
+
+.detalle-portada {
+    width: 220px;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: var(--accent-soft);
+    margin-bottom: 1.5rem;
+}
+
+.detalle-libro h2 {
+    font-size: 2rem;
+    margin: 0 0 1rem;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.8rem;
+    border-radius: 3px;
+    font-size: 0.85rem;
+    background-color: var(--accent-soft);
+    color: var(--accent);
+}
+
+.ficha {
+    margin: 2.5rem 0;
+    text-align: left;
+}
+
+.ficha-fila {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.ficha-fila dt {
+    color: var(--ink-soft);
+}
+
+.ficha-fila dd {
+    margin: 0;
+}
+
+.volver {
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+}
+
+/* Autor */
+
+.autor {
+    display: flex;
+    gap: 2.5rem;
+    align-items: flex-start;
+    padding-top: 2rem;
+}
+
+.autor-foto {
+    width: 220px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: var(--accent-soft);
+    flex-shrink: 0;
+}
+
+.autor-texto h2 {
+    font-size: 2rem;
+    margin: 0 0 0.3rem;
+}
+
+.autor-datos {
+    color: var(--accent);
+    font-size: 0.9rem;
+    margin: 0 0 1.2rem;
+}
+
+.autor-texto p {
+    margin: 0 0 1rem;
+}
+
+@media (max-width: 600px) {
+    .autor {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
