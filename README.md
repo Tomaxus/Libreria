@@ -1,4 +1,4 @@
-# Biblioteca Paulo Coelho
+# Biblioteca de libors de Paulo Coelho
 
 Aplicación web desarrollada con Django para consultar un catálogo de libros de Paulo Coelho.
 
