@@ -33,6 +33,11 @@
             </div>
         </dl>
 
+        <div class="acciones">
+            <a href="{% url 'editar' libro.id %}" class="boton">Editar</a>
+            <a href="{% url 'eliminar' libro.id %}" class="boton boton-peligro">Eliminar</a>
+        </div>
+
         <a href="{% url 'listado' %}" class="volver">&larr; Volver al catálogo</a>
     </article>
 {% endblock %}
