@@ -54,3 +54,11 @@ Evidencias/          capturas del proyecto
 - `/libros/<object-id>/` muestra el detalle de un libro.
 - `/libros/autor/` muestra información sobre Paulo Coelho.
 - `/admin/` abre el panel de administración de Django.
+
+## Autor
+
+Tomás Uribe Sánchez<br>
+Estudiante de Ingeniería de Sistemas e Informática<br>
+Universidad Pontificia Bolivariana
+
+
