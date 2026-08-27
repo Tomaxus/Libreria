@@ -1,0 +1,38 @@
+.autor {
+    display: flex;
+    gap: 2.5rem;
+    align-items: flex-start;
+    padding-top: 2rem;
+}
+
+.autor-foto {
+    width: 220px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: var(--accent-soft);
+    flex-shrink: 0;
+}
+
+.autor-texto h2 {
+    font-size: 2rem;
+    margin: 0 0 0.3rem;
+}
+
+.autor-datos {
+    color: var(--accent);
+    font-size: 0.9rem;
+    margin: 0 0 1.2rem;
+}
+
+.autor-texto p {
+    margin: 0 0 1rem;
+}
+
+@media (max-width: 600px) {
+    .autor {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}

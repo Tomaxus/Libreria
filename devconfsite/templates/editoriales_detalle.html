@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block titulo %}{{ editorial.nombre }} | Biblioteca Paulo Coelho{% endblock %}
+
+{% block estilos %}
+    <link rel="stylesheet" href="{% static 'css/editoriales_detalle.css' %}">
+{% endblock %}
+
+{% block contenido %}
+    <article class="detalle-libro">
+        <h2>{{ editorial.nombre }}</h2>
+
+        <dl class="ficha">
+            <div class="ficha-fila">
+                <dt>País</dt>
+                <dd>{{ editorial.pais }}</dd>
+            </div>
+        </dl>
+
+        <h3>Libros publicados</h3>
+        <section class="catalogo">
+            {% for libro in libros %}
+                <article class="libro-card">
+                    <a href="{% url 'detalle' libro.id %}" class="libro-card-link">
+                        <img class="libro-portada" src="{% static libro.imagen %}" alt="Portada de {{ libro.titulo }}">
+                        <h2>{{ libro.titulo }}</h2>
+                        <p class="libro-meta">{{ libro.anio }}</p>
+                    </a>
+                </article>
+            {% empty %}
+                <p>Esta editorial todavía no tiene libros registrados.</p>
+            {% endfor %}
+        </section>
+
+        <a href="{% url 'listado_editoriales' %}" class="volver">&larr; Volver a editoriales</a>
+    </article>
+{% endblock %}

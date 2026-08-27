@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block titulo %}Biblioteca Paulo Coelho{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    {% block estilos %}{% endblock %}
+</head>
+<body>
+    <header>
+        <h1><a href="{% url 'listado' %}">Biblioteca Paulo Coelho</a></h1>
+        <nav>
+            <a href="{% url 'listado' %}">Catálogo</a>
+            <a href="{% url 'listado_editoriales' %}">Editoriales</a>
+            <a href="{% url 'autor' %}">Sobre el autor</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block contenido %}{% endblock %}
+    </main>
+
+    <footer>
+    </footer>
+</body>
+</html>

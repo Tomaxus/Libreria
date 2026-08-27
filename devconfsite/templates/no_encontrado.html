@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block titulo %}Libro no encontrado | Biblioteca Paulo Coelho{% endblock %}
+
+{% block estilos %}
+    <link rel="stylesheet" href="{% static 'css/no_encontrado.css' %}">
+{% endblock %}
+
+{% block contenido %}
+    <article class="no-encontrado">
+        <h2>Libro no encontrado</h2>
+        <p>No existe ningún libro con ese id</p>
+        <a href="{% url 'listado' %}">&larr; Volver al catálogo</a>
+    </article>
+{% endblock %}

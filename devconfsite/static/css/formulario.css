@@ -1,0 +1,31 @@
+.formulario {
+    max-width: 480px;
+    margin: 2rem auto;
+}
+
+.formulario p {
+    margin: 0 0 1.1rem;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 0.3rem;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+}
+
+.formulario input,
+.formulario select {
+    width: 100%;
+    padding: 0.55rem;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: var(--sans);
+    background-color: #fff;
+    color: var(--ink);
+}
+
+.formulario .boton {
+    margin-top: 0.5rem;
+}

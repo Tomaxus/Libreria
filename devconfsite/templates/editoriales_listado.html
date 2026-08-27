@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block titulo %}Editoriales | Biblioteca Paulo Coelho{% endblock %}
+
+{% block estilos %}
+    <link rel="stylesheet" href="{% static 'css/editoriales_listado.css' %}">
+{% endblock %}
+
+{% block contenido %}
+    <div class="catalogo-header">
+        <h2>Editoriales</h2>
+    </div>
+
+    <section class="catalogo">
+        {% for editorial in editoriales %}
+            <article class="libro-card">
+                <a href="{% url 'detalle_editorial' editorial.id %}" class="libro-card-link">
+                    <h2>{{ editorial.nombre }}</h2>
+                    <p class="libro-meta">{{ editorial.pais }}</p>
+                </a>
+            </article>
+        {% endfor %}
+    </section>
+{% endblock %}

@@ -1,0 +1,50 @@
+.catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem 2rem;
+    padding-top: 1rem;
+}
+
+.libro-card {
+    flex: 1 1 250px;
+    border-top: 1px solid var(--line);
+    padding-top: 1.25rem;
+}
+
+.libro-card-link {
+    color: inherit;
+    display: block;
+}
+
+.libro-card-link:hover {
+    text-decoration: none;
+}
+
+.libro-card-link:hover h2 {
+    color: var(--accent);
+}
+
+.libro-card-link:hover .libro-portada {
+    background-color: var(--accent);
+}
+
+.libro-portada {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: var(--accent-soft);
+    margin-bottom: 0.9rem;
+}
+
+.libro-card h2 {
+    font-size: 1.15rem;
+    margin: 0 0 0.4rem;
+    color: var(--ink);
+}
+
+.libro-meta {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+}

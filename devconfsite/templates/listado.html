@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block titulo %}Catálogo | Biblioteca Paulo Coelho{% endblock %}
+
+{% block estilos %}
+    <link rel="stylesheet" href="{% static 'css/listado.css' %}">
+{% endblock %}
+
+{% block contenido %}
+    <div class="catalogo-header">
+        <h2>Catálogo</h2>
+        <a href="{% url 'crear' %}" class="boton">+ Nuevo libro</a>
+    </div>
+
+    <section class="catalogo">
+        {% for libro in libros %}
+            <article class="libro-card">
+                <a href="{% url 'detalle' libro.id %}" class="libro-card-link">
+                    <img class="libro-portada" src="{% static libro.imagen %}" alt="Portada de {{ libro.titulo }}">
+                    <h2>{{ libro.titulo }}</h2>
+                    <p class="libro-meta">{{ libro.anio }} &middot; {{ libro.editorial.nombre }}</p>
+                </a>
+            </article>
+        {% endfor %}
+    </section>
+{% endblock %}
